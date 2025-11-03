@@ -117,7 +117,7 @@ public class PintureriaMain {
 			    System.out.println("Producto eliminado.");
 			    break;
 		
-		case 7: //Salir
+		case 7: //Salir.
 		System.out.println("Saliendo...");
 		break;
 		
