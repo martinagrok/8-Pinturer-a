@@ -63,7 +63,7 @@ public class PintureriaMain {
 			
 		break;
 		
-		case 3: //Mostrar proveedores y productos
+		case 3: //Mostrar proveedores y productoss
 			for (Proveedor p : proveedores ) {
 				System.out.println("Nombre: " + p.getNombreProveedor() + ". Teléfono: " + p.getTelefono());
 			}
