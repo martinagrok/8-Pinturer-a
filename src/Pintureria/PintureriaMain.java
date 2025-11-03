@@ -69,7 +69,7 @@ public class PintureriaMain {
 			}
 		break;
 		
-		case 4: //Buscar producto
+		case 4: //Buscar productos
 			System.out.println("Ingrese el nombre del producto a buscar:");
 		    String buscarProd = sc.nextLine().toLowerCase();
 		    boolean encontrado = false;
