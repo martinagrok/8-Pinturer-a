@@ -82,7 +82,7 @@ public class PintureriaMain {
 		        System.out.println("Producto no encontrado.");}
 		break;
 	
-		case 5: //Modificar precio
+		case 5: //Modificar precios
 			 System.out.println("Ingrese el nombre del producto a modificar:");
 			 String prodAModificar = sc.nextLine();
 			 boolean modificado = false;
