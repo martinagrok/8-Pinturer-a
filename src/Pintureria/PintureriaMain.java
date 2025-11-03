@@ -108,7 +108,7 @@ public class PintureriaMain {
 		System.out.println("No se encontró el producto");}
 		break;
 		
-		case 6: //Eliminar producto
+		case 6: //Eliminar productos
 			 System.out.println("Ingrese el nombre del producto a eliminar:");
 			    String prodAEliminar = sc.nextLine();
 			    for (Proveedor p : proveedores) {
